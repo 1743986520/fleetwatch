@@ -1,0 +1,4 @@
+# Agentware 2026 — submission metadata
+name = "FleetWatch"
+track = "developer-workflow"
+description = "An unattended fleet-monitoring watchdog agent that polls a monitoring API, restarts allowlisted stopped services in a sandbox, and escalates hands-off whenever monitored data is hostile, contradictory or malformed."
